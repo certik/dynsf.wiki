@@ -1,0 +1,9 @@
+#summary Getting started
+= Getting started =
+
+== Installation ==
+
+Dynsf is a simple python-distutils program, hence, it's installable by simply unpacking the code, change directory into the code root, and doing something in the line with
+<code language="bash">
+./setup.py install --prefix=$HOME/my-dynsf-install
+</code>
