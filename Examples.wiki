@@ -3,7 +3,7 @@
 Using LAMMPS to simulate a one dimensional (periodic boundary) chain of 100 particles, bonded together with a Morse style bond.
 
 == LAMMPS input ==
-The 100 particles were placed along the z-axis with a nearest neighbor distance of 3 Å in a 10x10x300 simulation box. LAMMPS were setup according to
+The 100 particles, each having a mass of 24.3 u, were placed along the z-axis with a nearest neighbor distance of 3 Å in a 10x10x300 simulation box. LAMMPS were setup according to
 {{{
 units metal
 boundary p p p
@@ -23,6 +23,7 @@ timestep 1e-2
 
 After equilibrating for 1000000 time steps, a consecutive 1000000 time steps were dumped into a XTC-file.
 
+From a simply analysis of some 1000 of the first trajectory frames, considering a subset of k-values corresponding to a line along the particle chain, one obtains
 
 http://wiki.dynsf.googlecode.com/git/images/S_k.png
 
