@@ -1,6 +1,6 @@
 = Simple Chain of Particles =
 
-Using LAMMPS to simulate a one dimensional (periodic boundary) chain of 100 particles, bonded together with a Morse style bond.
+Using LAMMPS to simulate a one dimensional (periodic boundary) chain of 100 particles, bonded together with a [http://lammps.sandia.gov/doc/bond_morse.html Morse style] bond.
 
 == LAMMPS input ==
 The 100 particles, each having a mass of 24.3 u, were placed along the z-axis with a nearest neighbor distance of 3 Å in a 10x10x300 simulation box. LAMMPS were setup according to
