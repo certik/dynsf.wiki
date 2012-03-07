@@ -1,5 +1,5 @@
-= Quick start =
-
+= Building and installing =
+== Quick start ==
 Dynsf is a simple python-distutils program, hence, it's installable by simply unpacking the code, change directory into the code root, and doing something in the line with
 {{{
 ./setup.py install --prefix=/my/install/prefix
@@ -12,6 +12,6 @@ export PYTHONPATH=$PYTHONPATH:/my/install/prefix/lib/pythonX.Y/site-packages
 
 It should then be possible to invoke dynsf from the command line.
 
-= Choice of compiler and options =
+== Choice of compiler and options ==
 A small part (the part calculating rho(*k*) for a set of atoms and *k*-points) is written in C.
 By default, the system compiler will be used. This can be overridden by, prior to the build-phase, altering the  build_config.py file accordingly.
