@@ -23,8 +23,8 @@ timestep 1e-2
 
 After equilibrating for 1000000 time steps, a consecutive 1000000 time steps were dumped into a XTC-file.
 
-From a simply analysis of some 1000 of the first trajectory frames, considering a subset of k-values corresponding to a line along the particle chain, one obtains
-
+From a simply analysis of some 1000 of the first trajectory frames, considering a subset of k-values corresponding to a line along the particle chain, one can obtain e.g. the static structure factor through the intermediate scattering function (S(k)=F(k,0)),
 http://wiki.dynsf.googlecode.com/git/images/S_k.png
 
+Or the static structure factor, S(k,w),
 http://wiki.dynsf.googlecode.com/git/images/S_k_w.png
