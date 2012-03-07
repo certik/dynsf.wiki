@@ -1,11 +1,9 @@
-#Dynsf example overview
-
-= Chain of Particles =
+= Simple Chain of Particles =
 
 Using LAMMPS to simulate a one dimensional (periodic boundary) chain of 100 particles, bonded together with a Morse style bond.
 
 == LAMMPS input ==
-The 100 particles were placed along the z-axis with a nearest neighbor distance of 3 Å in a 10x10x300 simulation box.
+The 100 particles were placed along the z-axis with a nearest neighbor distance of 3 Å in a 10x10x300 simulation box. LAMMPS were setup according to
 {{{
 units metal
 boundary p p p
@@ -22,6 +20,9 @@ velocity all set 0.0 0.0 NULL units box
 fix integrator all nve
 timestep 1e-2
 }}}
+
+After equilibrating for 1000000 time steps, a consecutive 1000000 time steps were dumped into a XTC-file.
+
 
 http://wiki.dynsf.googlecode.com/git/images/S_k.png
 
