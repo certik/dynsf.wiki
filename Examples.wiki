@@ -3,7 +3,7 @@
 Using LAMMPS to simulate a one dimensional (periodic boundary) chain of 100 particles, bonded together with a [http://lammps.sandia.gov/doc/bond_morse.html Morse style] bond.
 
 == LAMMPS input ==
-The 100 particles, each having a mass of 24.3 u, were placed along the z-axis with a nearest neighbor distance of 3 Å in a 10x10x300 simulation box. LAMMPS were setup according to
+The 100 particles, each having a mass of 24.3 u, were placed along the z-axis with a nearest neighbor distance of 3 Å in a 10x10x300 Å^3^ simulation box. LAMMPS were setup according to
 {{{
 units metal
 boundary p p p
@@ -30,9 +30,9 @@ Or the dynamical structure factor, S(k,w), as a filled contour plot,
 http://wiki.dynsf.googlecode.com/git/images/S_k_w.png
 
 
-= NaCl example =
+= Sodium Chloride at high-ish temperature =
 
-Considering a simple NaCl system consisting of 475 + 475 ions, simulated at a temperature around 1200 K.
+Considering a simple NaCl system consisting of 475 + 475 ions, in a 31.6^3^ Å^3^ periodic boundary box, simulated at a temperature around 1200 K.
 
 == LAMMPS input ==
 The relevant LAMMPS input could be something in the line with
@@ -54,6 +54,7 @@ pair_modify shift yes
 kspace_style pppm 1e-5
 }}}
 
-A surf-plot of the partial (Na-Na) S(k,w) using Matlab's surf plot,
+A surf-plot of the partial S,,Na Na,,(k,w) using Matlab's surf plot,
 http://wiki.dynsf.googlecode.com/git/images/S_k_w_NaNa.png
+
 
