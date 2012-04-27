@@ -26,12 +26,13 @@ After equilibrating for 1000000 time steps, a consecutive 1000000 time steps wer
 From a simply analysis of some 1000 of the first trajectory time steps, considering a subset of k-values corresponding to a line along the particle chain, one can obtain e.g. the static structure factor through the intermediate scattering function (S(k)=F(k,0)),
 http://wiki.dynsf.googlecode.com/git/images/S_k.png
 
-Or the dynamical structure factor, S(k,w),
+Or the dynamical structure factor, S(k,w), as a filled contour plot,
 http://wiki.dynsf.googlecode.com/git/images/S_k_w.png
+
 
 = NaCl example =
 
-Considering a simple NaCl system consisting of 475 + 475 ions, simulated at a temperature around 1500 K.
+Considering a simple NaCl system consisting of 475 + 475 ions, simulated at a temperature around 1200 K.
 
 == LAMMPS input ==
 The relevant LAMMPS input could be something in the line with
@@ -53,6 +54,6 @@ pair_modify shift yes
 kspace_style pppm 1e-5
 }}}
 
-A surf-plot of the partial (Na-Na) S(k,omega) using Matlab's surf plot,
+A surf-plot of the partial (Na-Na) S(k,w) using Matlab's surf plot,
 http://wiki.dynsf.googlecode.com/git/images/S_k_w_NaNa.png
 
