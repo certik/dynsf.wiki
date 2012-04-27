@@ -28,3 +28,31 @@ http://wiki.dynsf.googlecode.com/git/images/S_k.png
 
 Or the dynamical structure factor, S(k,w),
 http://wiki.dynsf.googlecode.com/git/images/S_k_w.png
+
+= NaCl example =
+
+Considering a simple NaCl system consisting of 475 + 475 ions, simulated at a temperature around 1500 K.
+
+== LAMMPS input ==
+The relevant LAMMPS input could be something in the line with
+{{{
+units metal
+boundary p p p
+atom_style charge
+
+read_data data.x
+group  Na type 1
+group  Cl type 2
+
+# Parameters from Lewis and Singer, J Chem Soc Faraday Trans, _71_, 41
+pair_style born/coul/long 7.6 15
+pair_coeff 1 1  0.26373  0.317  2.340  1.0487  -0.49938
+pair_coeff 1 2  0.21099  0.317  2.755  6.6613  -8.6767
+pair_coeff 2 2  0.15824  0.317  3.170  72.409  -145.44
+pair_modify shift yes
+kspace_style pppm 1e-5
+}}}
+
+A surf-plot of the partial (Na-Na) S(k,omega) using Matlab's surf plot,
+http://wiki.dynsf.googlecode.com/git/images/S_k_w_NaNa.png
+
