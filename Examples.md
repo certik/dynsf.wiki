@@ -25,10 +25,10 @@ timestep 1e-2
 After equilibrating for 1000000 time steps, a consecutive 1000000 time steps were dumped into a XTC-file.
 
 From a simply analysis of some 1000 of the first trajectory time steps, considering a subset of k-values corresponding to a line along the particle chain, one can obtain e.g. the static structure factor through the intermediate scattering function (S(k)=F(k,0)),
-http://wiki.dynsf.googlecode.com/git/images/S_k.png
+![](https://raw.githubusercontent.com/wiki/certik/dynsf/images/S_k.png)
 
 Or the dynamical structure factor, S(k,w), as a filled contour plot,
-http://wiki.dynsf.googlecode.com/git/images/S_k_w.png
+![](https://raw.githubusercontent.com/wiki/certik/dynsf/images/S_k_w.png)
 
 
 # Sodium Chloride at high-ish temperature
@@ -53,9 +53,7 @@ pair_coeff 1 2  0.21099  0.317  2.755  6.6613  -8.6767
 pair_coeff 2 2  0.15824  0.317  3.170  72.409  -145.44
 pair_modify shift yes
 kspace_style pppm 1e-5
-``
+```
 
 A surf-plot of the partial S,,Na Na,,(k,w) using Matlab's surf plot,
-http://wiki.dynsf.googlecode.com/git/images/S_k_w_NaNa.png
-
-
+![](https://raw.githubusercontent.com/wiki/certik/dynsf/images/S_k_w_NaNa.png)
